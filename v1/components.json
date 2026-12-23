@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "revision": 9,
+  "revision": 10,
   "components": [
     {
-      "id": "proton-11.0-3-directec2",
+      "id": "proton-11.0-3-directec3",
       "kind": "wine",
       "name": "Proton 11.0-3 DirectEC",
-      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/proton-11.0-3-directec2.wcp",
-      "sha256": "bd77551e1993ad5f262c41c0cd086ff9b402f5c267ed1ede68dc2a2275e2c63c",
-      "bytes": 90801767,
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/proton-11.0-3-directec3.wcp",
+      "sha256": "b27911815cacb0000d96fe697fe474535f4800d1e358a66449450c2ebeada71f",
+      "bytes": 90781363,
       "license": "LGPL-2.1-or-later",
       "homepage": "https://github.com/ValveSoftware/wine",
       "source": {
-        "name": "proton-11.0-3-directec2",
+        "name": "proton-11.0-3-directec3",
         "repository": "https://github.com/ValveSoftware/wine",
         "commit": "957ac7cfa4f533fe995b3cccdddf9646b25f16f0"
       },
