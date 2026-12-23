@@ -25,7 +25,7 @@
   ],
   "catalog": {
     "schema": 1,
-    "revision": 11,
+    "revision": 12,
     "components": [
       {
         "id": "proton-11.0-3-directec4",
@@ -536,6 +536,23 @@
         "homepage": "https://github.com/wine-mono/wine-mono",
         "required": true,
         "note": "Pour les programmes et les jeux .NET ou XNA, et pour Epic Games."
+      },
+      {
+        "id": "optiscaler-0.9.5",
+        "kind": "upscaler",
+        "name": "OptiScaler 0.9.5",
+        "url": "https://github.com/optiscaler/OptiScaler/releases/download/v0.9.5/Optiscaler_0.9.5-final.20261116.7z",
+        "sha256": "77e3ed76bed04e1fb32bacb5a72799ff172f3da22ed5231c0cf3e84fe6761662",
+        "bytes": 70418897,
+        "license": "GPL-3.0",
+        "homepage": "https://github.com/optiscaler/OptiScaler",
+        "source": {
+          "name": "optiscaler-0.9.5",
+          "repository": "https://github.com/optiscaler/OptiScaler",
+          "commit": "90d9568d576d93ebb2d6c1c207596d21e9900651"
+        },
+        "required": false,
+        "note": "Fait tourner le FSR d'AMD dans les jeux qui proposent le DLSS. À activer dans « Moteur PC », « Remplacer le DLSS »."
       }
     ]
   }
