@@ -1,0 +1,516 @@
+{
+  "schema": 1,
+  "revision": 9,
+  "components": [
+    {
+      "id": "proton-11.0-3-directec2",
+      "kind": "wine",
+      "name": "Proton 11.0-3 DirectEC",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/proton-11.0-3-directec2.wcp",
+      "sha256": "bd77551e1993ad5f262c41c0cd086ff9b402f5c267ed1ede68dc2a2275e2c63c",
+      "bytes": 90801767,
+      "license": "LGPL-2.1-or-later",
+      "homepage": "https://github.com/ValveSoftware/wine",
+      "source": {
+        "name": "proton-11.0-3-directec2",
+        "repository": "https://github.com/ValveSoftware/wine",
+        "commit": "957ac7cfa4f533fe995b3cccdddf9646b25f16f0"
+      },
+      "required": true
+    },
+    {
+      "id": "fex-2612-directec1",
+      "kind": "fex",
+      "name": "FEX 2612 DirectEC",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/fex-2612-directec1.wcp",
+      "sha256": "e79da58d151428bddb5d2103947e0b87d6c03c00677dba662504e4b9e4ae3e25",
+      "bytes": 1300822,
+      "license": "MIT",
+      "homepage": "https://github.com/FEX-Emu/FEX",
+      "source": {
+        "name": "fex-2612",
+        "repository": "https://github.com/FEX-Emu/FEX",
+        "commit": "76adaa0f69d5534cd4d6978983d3a165ae39242c"
+      },
+      "required": true
+    },
+    {
+      "id": "fex-2612",
+      "kind": "fex",
+      "name": "FEX 2612",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/fex-2612.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/FEXCore/FEXCore-2612.wcp",
+      "sha256": "d1c309e46a9181f1e71bd9545de7ac40b084423663d6f88686427cbb7813fd99",
+      "bytes": 1499427,
+      "license": "MIT",
+      "homepage": "https://github.com/FEX-Emu/FEX",
+      "source": {
+        "name": "fex-2612",
+        "repository": "https://github.com/FEX-Emu/FEX",
+        "commit": "76adaa0f69d5534cd4d6978983d3a165ae39242c"
+      },
+      "required": false
+    },
+    {
+      "id": "fex-2611",
+      "kind": "fex",
+      "name": "FEX 2611",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/fex-2611.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/FEXCore/FEXCore-2611.wcp",
+      "sha256": "092aa8ee1732ba41a3c117b757aca83ddf635daebfb90904ec1fbf54502218b8",
+      "bytes": 1494431,
+      "license": "MIT",
+      "homepage": "https://github.com/FEX-Emu/FEX",
+      "source": {
+        "name": "fex-2611",
+        "repository": "https://github.com/FEX-Emu/FEX",
+        "commit": "8f92e80dccd043e5f9e2cec1be69f5168562eab9"
+      },
+      "required": false
+    },
+    {
+      "id": "wowbox64-0.4.2",
+      "kind": "wowbox64",
+      "name": "WowBox64 0.4.2",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/wowbox64-0.4.2.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/WOWBOX64/wowbox64-0.4.2.wcp",
+      "sha256": "2f070c176a41081c982dd939429d03414708dfd8859a47eb190a486d4178777d",
+      "bytes": 1259044,
+      "license": "MIT",
+      "homepage": "https://github.com/ptitSeb/box64",
+      "source": {
+        "name": "box64-0.4.2",
+        "repository": "https://github.com/ptitSeb/box64",
+        "commit": "7eeb5016493dab4e143d53da50dd47bfb44a9509"
+      },
+      "required": false
+    },
+    {
+      "id": "dxvk-3.2.1-arm64ec",
+      "kind": "dxvk",
+      "name": "DXVK 3.2.1 (ARM64EC)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/dxvk-3.2.1-arm64ec.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/DXVK-ARM64EC/dxvk-arm64ec-3.2.1.wcp",
+      "sha256": "bdcf677c1def3ddee7012caf488a1f57841bb7b954adf412ea7588580dd297c5",
+      "bytes": 6735640,
+      "license": "Zlib",
+      "homepage": "https://github.com/doitsujin/dxvk",
+      "source": {
+        "name": "dxvk-3.2.1",
+        "repository": "https://github.com/doitsujin/dxvk",
+        "commit": "83247ae03db742faee609d31619a86dcdbfe0a3e"
+      },
+      "required": true
+    },
+    {
+      "id": "dxvk-gplasync-3.2.1-1-arm64ec",
+      "kind": "dxvk",
+      "name": "DXVK 3.2.1 GPLAsync (ARM64EC)",
+      "url": "https://github.com/Arihany/WinlatorWCPHub/releases/download/DXVK-GPLASYNC-ARM64EC/dxvk-gplasync-arm64ec-3.2.1-1.wcp",
+      "sha256": "e85d117f608036accbc64b006d648b0b10550c7687d0645d18d20b54ea52e2c5",
+      "bytes": 6737064,
+      "license": "Zlib",
+      "homepage": "https://gitlab.com/Ph42oN/dxvk-gplasync",
+      "required": false,
+      "note": "Moins de saccades pendant la compilation des effets, au prix de quelques défauts d'affichage passagers."
+    },
+    {
+      "id": "dxvk-3.1.1-arm64ec",
+      "kind": "dxvk",
+      "name": "DXVK 3.1.1 (ARM64EC)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/dxvk-3.1.1-arm64ec.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/DXVK-ARM64EC/dxvk-arm64ec-3.1.1.wcp",
+      "sha256": "f3765e3589a5b84888d52cc03f26e93c2d3db3565def47dc63cb75a183aaaaaa",
+      "bytes": 6621711,
+      "license": "Zlib",
+      "homepage": "https://github.com/doitsujin/dxvk",
+      "source": {
+        "name": "dxvk-3.1.1",
+        "repository": "https://github.com/doitsujin/dxvk",
+        "commit": "b1a1c99ab52b687cf950d62c88bc2fa316b41663"
+      },
+      "required": false
+    },
+    {
+      "id": "dxvk-2.7.1-arm64ec",
+      "kind": "dxvk",
+      "name": "DXVK 2.7.1 (ARM64EC)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/dxvk-2.7.1-arm64ec.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/DXVK-ARM64EC/dxvk-arm64ec-2.7.1.wcp",
+      "sha256": "6824dfe540250321c4a51e609e5b5ebf5fcd2f245bfbfc7f813fa8e3ac1f598a",
+      "bytes": 4573076,
+      "license": "Zlib",
+      "homepage": "https://github.com/doitsujin/dxvk",
+      "source": {
+        "name": "dxvk-2.7.1",
+        "repository": "https://github.com/doitsujin/dxvk",
+        "commit": "c3dd74be6baec53786d4e064a572185b70347a17"
+      },
+      "required": false
+    },
+    {
+      "id": "dxvk-2.4.1-arm64ec",
+      "kind": "dxvk",
+      "name": "DXVK 2.4.1 (ARM64EC)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/dxvk-2.4.1-arm64ec.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/DXVK-ARM64EC/dxvk-arm64ec-2.4.1-pre-reg.wcp",
+      "sha256": "deb3d8c20c4fc798c28e12c18472f7e3142b51a0a3cedb09f6bc2eaa48ac1f4f",
+      "bytes": 4334840,
+      "license": "Zlib",
+      "homepage": "https://github.com/doitsujin/dxvk",
+      "source": {
+        "name": "dxvk-2.4.1",
+        "repository": "https://github.com/doitsujin/dxvk",
+        "commit": "0cf05780abd7250c2cd713b7749cf32180157cf5"
+      },
+      "required": false,
+      "note": "Pour les téléphones plus anciens, ou si une version récente affiche mal un jeu."
+    },
+    {
+      "id": "dxvk-3.2.1",
+      "kind": "dxvk",
+      "name": "DXVK 3.2.1 (officiel, x86)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/dxvk-3.2.1.tar.gz",
+      "origin": "https://github.com/doitsujin/dxvk/releases/download/v3.2.1/dxvk-3.2.1.tar.gz",
+      "sha256": "18798917339c189a6b310f7f72a52fb85bbffc3b2c947b7934b5d271e522405c",
+      "bytes": 18671440,
+      "license": "Zlib",
+      "homepage": "https://github.com/doitsujin/dxvk",
+      "source": {
+        "name": "dxvk-3.2.1",
+        "repository": "https://github.com/doitsujin/dxvk",
+        "commit": "83247ae03db742faee609d31619a86dcdbfe0a3e"
+      },
+      "required": false,
+      "note": "Fichiers des auteurs, traduits pendant le jeu : plus lents que la version ARM64EC."
+    },
+    {
+      "id": "vkd3d-proton-3.2-arm64ec",
+      "kind": "vkd3d",
+      "name": "VKD3D-Proton 3.2 (ARM64EC)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/vkd3d-proton-3.2-arm64ec.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/VKD3D-PROTON-ARM64EC/vkd3d-proton-arm64ec-3.2.wcp",
+      "sha256": "786e7a4328f49dd7f1f5d9794a2142d9cb24d3e2c3294c9e4cb506368cc63eeb",
+      "bytes": 3442715,
+      "license": "LGPL-2.1-or-later",
+      "homepage": "https://github.com/HansKristian-Work/vkd3d-proton",
+      "source": {
+        "name": "vkd3d-proton-3.2",
+        "repository": "https://github.com/HansKristian-Work/vkd3d-proton",
+        "commit": "16ff748bd71a8662ac993fdf66f79370357608c4"
+      },
+      "required": true
+    },
+    {
+      "id": "vkd3d-proton-3.1-arm64ec",
+      "kind": "vkd3d",
+      "name": "VKD3D-Proton 3.1 (ARM64EC)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/vkd3d-proton-3.1-arm64ec.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/VKD3D-PROTON-ARM64EC/vkd3d-proton-arm64ec-3.1.wcp",
+      "sha256": "07a5e57db0f336ea4103361b1bd7c4214ab4388d8c09053caa1e93c328e9ec8e",
+      "bytes": 3422805,
+      "license": "LGPL-2.1-or-later",
+      "homepage": "https://github.com/HansKristian-Work/vkd3d-proton",
+      "source": {
+        "name": "vkd3d-proton-3.1",
+        "repository": "https://github.com/HansKristian-Work/vkd3d-proton",
+        "commit": "4522cc1a8b1347f1ab1b0f7b14a23ed9444d95d1"
+      },
+      "required": false
+    },
+    {
+      "id": "vkd3d-proton-2.14.1-arm64ec",
+      "kind": "vkd3d",
+      "name": "VKD3D-Proton 2.14.1 (ARM64EC)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/vkd3d-proton-2.14.1-arm64ec.wcp",
+      "origin": "https://github.com/Arihany/WinlatorWCPHub/releases/download/VKD3D-PROTON-ARM64EC/vkd3d-proton-arm64ec-2.14.1.wcp",
+      "sha256": "f46f2963e3ef0778daa59fc76d06f12d625b2d2c66ffbcb3a0538e20a22af116",
+      "bytes": 2175476,
+      "license": "LGPL-2.1-or-later",
+      "homepage": "https://github.com/HansKristian-Work/vkd3d-proton",
+      "source": {
+        "name": "vkd3d-proton-2.14.1",
+        "repository": "https://github.com/HansKristian-Work/vkd3d-proton",
+        "commit": "0d66699b1b1e250ef19d793f2649d9288b0808ff"
+      },
+      "required": false,
+      "note": "Pour les téléphones plus anciens, ou si une version récente affiche mal un jeu."
+    },
+    {
+      "id": "vkd3d-proton-3.2",
+      "kind": "vkd3d",
+      "name": "VKD3D-Proton 3.2 (officiel, x86)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/vkd3d-proton-3.2.tar.zst",
+      "origin": "https://github.com/HansKristian-Work/vkd3d-proton/releases/download/v3.2/vkd3d-proton-3.2.tar.zst",
+      "sha256": "48c7bec7ce0846d045d97998a66a9d1a34bc7643ef6dae75a3cb81e810d08d9b",
+      "bytes": 5739576,
+      "license": "LGPL-2.1-or-later",
+      "homepage": "https://github.com/HansKristian-Work/vkd3d-proton",
+      "source": {
+        "name": "vkd3d-proton-3.2",
+        "repository": "https://github.com/HansKristian-Work/vkd3d-proton",
+        "commit": "16ff748bd71a8662ac993fdf66f79370357608c4"
+      },
+      "required": false,
+      "note": "Fichiers des auteurs, traduits pendant le jeu : plus lents que la version ARM64EC."
+    },
+    {
+      "id": "d7vk-2.5",
+      "kind": "d7vk",
+      "name": "D7VK 2.5",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/d7vk-2.5.zip",
+      "origin": "https://github.com/WinterSnowfall/d7vk/releases/download/v2.5/d7vk-v2.5.zip",
+      "sha256": "f566ea13179309ddf334e155fa29ae624d937ed88a4874a5dacb7ba61e76eedb",
+      "bytes": 3493657,
+      "license": "Zlib",
+      "homepage": "https://github.com/WinterSnowfall/d7vk",
+      "source": {
+        "name": "d7vk-2.5",
+        "repository": "https://github.com/WinterSnowfall/d7vk",
+        "commit": "a17f6b7389ddaf5000a6a919c9040916ec7071ed"
+      },
+      "required": false,
+      "note": "Pour les jeux d'avant 2001 environ."
+    },
+    {
+      "id": "turnip-26.0.0-r8",
+      "kind": "gpu-driver",
+      "name": "Turnip 26.0.0 R8",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/turnip-26.0.0-r8.zip",
+      "origin": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/download/v26.0.0-rc08/Turnip_v26.0.0_R8.zip",
+      "sha256": "e634db0f929e2205e95511c769071817d0390180ec72c8e690bc76375e813715",
+      "bytes": 3478359,
+      "license": "MIT",
+      "homepage": "https://gitlab.freedesktop.org/mesa/mesa",
+      "source": {
+        "name": "mesa-26.0.0",
+        "repository": "https://gitlab.freedesktop.org/mesa/mesa.git",
+        "commit": "c10cba7efaa003e11c5c832bb2347e55c619ae7a"
+      },
+      "required": false,
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+    },
+    {
+      "id": "turnip-26.0.0-r8-gmem",
+      "kind": "gpu-driver",
+      "name": "Turnip 26.0.0 R8 (Gmem)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/turnip-26.0.0-r8-gmem.zip",
+      "origin": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/download/v26.0.0-rc08/Turnip_v26.0.0_R8_Gmem.zip",
+      "sha256": "b60bffe2844a271cd293011de307fe06d28549bd5b93d03749b7c9f39af4114b",
+      "bytes": 3478156,
+      "license": "MIT",
+      "homepage": "https://gitlab.freedesktop.org/mesa/mesa",
+      "source": {
+        "name": "mesa-26.0.0",
+        "repository": "https://gitlab.freedesktop.org/mesa/mesa.git",
+        "commit": "c10cba7efaa003e11c5c832bb2347e55c619ae7a"
+      },
+      "required": false,
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "note": "Conseillé par son auteur pour les Adreno 710 et 720."
+    },
+    {
+      "id": "turnip-26.0.0-r8-sysmem",
+      "kind": "gpu-driver",
+      "name": "Turnip 26.0.0 R8 (Sysmem)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/turnip-26.0.0-r8-sysmem.zip",
+      "origin": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/download/v26.0.0-rc08/Turnip_v26.0.0_R8_Sysmem.zip",
+      "sha256": "a440085d55c3108325133bb07538696791d78a184d1c3f1adac0fa85167ea3d6",
+      "bytes": 3478168,
+      "license": "MIT",
+      "homepage": "https://gitlab.freedesktop.org/mesa/mesa",
+      "source": {
+        "name": "mesa-26.0.0",
+        "repository": "https://gitlab.freedesktop.org/mesa/mesa.git",
+        "commit": "c10cba7efaa003e11c5c832bb2347e55c619ae7a"
+      },
+      "required": false,
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+    },
+    {
+      "id": "turnip-26.0.0-a8xx",
+      "kind": "gpu-driver",
+      "name": "Turnip 26.0.0 pour Adreno 8xx (essai)",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/turnip-26.0.0-a8xx.zip",
+      "origin": "https://github.com/K11MCH1/AdrenoToolsDrivers/releases/download/v26.0.0-rc08/turnip_a8xx.zip",
+      "sha256": "27e400a39cae06ac22695d74b837449868f712c679662c5793776bd575eca3bd",
+      "bytes": 2477437,
+      "license": "MIT",
+      "homepage": "https://gitlab.freedesktop.org/mesa/mesa",
+      "source": {
+        "name": "mesa-26.0.0",
+        "repository": "https://gitlab.freedesktop.org/mesa/mesa.git",
+        "commit": "c10cba7efaa003e11c5c832bb2347e55c619ae7a"
+      },
+      "required": false,
+      "gpu": "Adreno (TM) 8",
+      "note": "Très expérimental : l'affichage du téléphone peut se bloquer jusqu'à son redémarrage. À choisir toi-même dans les options d'un jeu."
+    },
+    {
+      "id": "directx-june-2010",
+      "kind": "windows-modules",
+      "name": "DirectX (juin 2010)",
+      "url": "https://download.microsoft.com/download/8/4/A/84A35BF1-DAFE-4AE8-82AF-AD2AE20B6B14/directx_Jun2010_redist.exe",
+      "sha256": "053f76dcbb28802e23341b6a787e3b0791c0fa5c8d4d011b1044172dbf89c73b",
+      "bytes": 100275120,
+      "license": "Microsoft",
+      "homepage": "https://www.microsoft.com/download/details.aspx?id=8109",
+      "required": false
+    },
+    {
+      "id": "vcrun2022-x86",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2015 à 2022 (32 bits)",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/ced55bd0-7b56-4221-832d-ba87f2f40e8c/0C09F2611660441084CE0DF425C51C11E147E6447963C3690F97E0B25C55ED64/VC_redist.x86.exe",
+      "sha256": "0c09f2611660441084ce0df425c51c11e147e6447963c3690f97e0b25c55ed64",
+      "bytes": 13953392,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2022-x64",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2015 à 2022 (64 bits)",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/ced55bd0-7b56-4221-832d-ba87f2f40e8c/CC0FF0EB1DC3F5188AE6300FAEF32BF5BEEBA4BDD6E8E445A9184072096B713B/VC_redist.x64.exe",
+      "sha256": "cc0ff0eb1dc3f5188ae6300faef32bf5beeba4bdd6e8e445a9184072096b713b",
+      "bytes": 25635768,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2013-x86",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2013 (32 bits)",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/10912113/5da66ddebb0ad32ebd4b922fd82e8e25/vcredist_x86.exe",
+      "sha256": "53b605d1100ab0a88b867447bbf9274b5938125024ba01f5105a9e178a3dcdbd",
+      "bytes": 6510136,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2013-x64",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2013 (64 bits)",
+      "url": "https://download.visualstudio.microsoft.com/download/pr/10912041/cee5d6bca2ddbcd039da727bf4acb48a/vcredist_x64.exe",
+      "sha256": "a4bba7701e355ae29c403431f871a537897c363e215cafe706615e270984f17c",
+      "bytes": 7200744,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2012-x86",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2012 (32 bits)",
+      "url": "https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x86.exe",
+      "sha256": "b924ad8062eaf4e70437c8be50fa612162795ff0839479546ce907ffa8d6e386",
+      "bytes": 6554576,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2012-x64",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2012 (64 bits)",
+      "url": "https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x64.exe",
+      "sha256": "681be3e5ba9fd3da02c09d7e565adfa078640ed66a0d58583efad2c1e3cc4064",
+      "bytes": 7186992,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2010-x86",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2010 (32 bits)",
+      "url": "https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x86.exe",
+      "sha256": "99dce3c841cc6028560830f7866c9ce2928c98cf3256892ef8e6cf755147b0d8",
+      "bytes": 8993744,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2010-x64",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2010 (64 bits)",
+      "url": "https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x64.exe",
+      "sha256": "f3b7a76d84d23f91957aa18456a14b4e90609e4ce8194c5653384ed38dada6f3",
+      "bytes": 10277328,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2008-x86",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2008 (32 bits)",
+      "url": "https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x86.exe",
+      "sha256": "8742bcbf24ef328a72d2a27b693cc7071e38d3bb4b9b44dec42aa3d2c8d61d92",
+      "bytes": 4483040,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2008-x64",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2008 (64 bits)",
+      "url": "https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x64.exe",
+      "sha256": "c5e273a4a16ab4d5471e91c7477719a2f45ddadb76c7f98a38fa5074a6838654",
+      "bytes": 5211080,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2005-x86",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2005 (32 bits)",
+      "url": "https://download.microsoft.com/download/8/B/4/8B42259F-5D70-43F4-AC2E-4B208FD8D66A/vcredist_x86.EXE",
+      "sha256": "8648c5fc29c44b9112fe52f9a33f80e7fc42d10f3b5b42b2121542a13e44adfd",
+      "bytes": 2710520,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun2005-x64",
+      "kind": "windows-modules",
+      "name": "Visual C++ 2005 (64 bits)",
+      "url": "https://download.microsoft.com/download/8/B/4/8B42259F-5D70-43F4-AC2E-4B208FD8D66A/vcredist_x64.EXE",
+      "sha256": "4487570bd86e2e1aac29db2a1d0a91eb63361fcaac570808eb327cd4e0e2240d",
+      "bytes": 3179000,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "vcrun6",
+      "kind": "windows-modules",
+      "name": "Visual C++ 6",
+      "url": "https://download.microsoft.com/download/vc60pro/Update/2/W9XNT4/EN-US/VC6RedistSetup_deu.exe",
+      "sha256": "c2eb91d9c4448d50e46a32fecbcc3b418706d002beab9b5f4981de552098cee7",
+      "bytes": 1837888,
+      "license": "Microsoft",
+      "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "required": false
+    },
+    {
+      "id": "wine-mono-10.4.1",
+      "kind": "mono",
+      "name": "Mono 10.4.1",
+      "url": "https://dl.winehq.org/wine/wine-mono/10.4.1/wine-mono-10.4.1-x86.tar.xz",
+      "sha256": "a16606ef0724202e6a6848ece6e0cbba64d11e2f11aefe744af1d93c6d9f99bb",
+      "bytes": 39590692,
+      "license": "MIT, LGPL-2.1, MS-PL, Zlib",
+      "homepage": "https://github.com/wine-mono/wine-mono",
+      "required": true,
+      "note": "Pour les programmes et les jeux .NET ou XNA, et pour Epic Games."
+    }
+  ]
+}
