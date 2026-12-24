@@ -2,6 +2,14 @@
   "schema": 1,
   "news": [
     {
+      "id": "tools",
+      "date": "2026-12-24",
+      "title": "Outils",
+      "text": "Le programme qui vérifie et signe les shaders partagés de DirectEC.",
+      "page": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/tag/tools",
+      "files": []
+    },
+    {
       "id": "2026-12-22-bienvenue",
       "date": "2026-12-22",
       "title": "Bienvenue dans DirectEC",
@@ -25,39 +33,60 @@
   ],
   "catalog": {
     "schema": 1,
-    "revision": 16,
+    "revision": 20,
     "components": [
       {
-        "id": "proton-11.0-3-directec5",
+        "id": "proton-11.0-3_direct-ec-v8",
         "kind": "wine",
-        "name": "Proton 11.0-3 DirectEC",
-        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/proton-11.0-3-directec5.wcp",
-        "sha256": "ba287eae2554e76a818350ed1b2d671cca73d4489f72d2d54c6b42ddd5f7c6e0",
-        "bytes": 90791980,
+        "name": "Proton-11.0-3_Direct'EC-v8",
+        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/Proton-11.0-3_DirectEC-v8.wcp",
+        "sha256": "496033f2ea37d382230555b9840b43323d949efd84205d597bf956dcedd31b55",
+        "bytes": 90791874,
         "license": "LGPL-2.1-or-later",
         "homepage": "https://github.com/ValveSoftware/wine",
         "source": {
-          "name": "proton-11.0-3-directec5",
+          "name": "Proton-11.0-3_DirectEC-v8",
           "repository": "https://github.com/ValveSoftware/wine",
           "commit": "957ac7cfa4f533fe995b3cccdddf9646b25f16f0"
         },
-        "required": true
+        "required": true,
+        "replaces": [
+          "proton-11.0-3-directec1",
+          "proton-11.0-3-directec2",
+          "proton-11.0-3-directec3",
+          "proton-11.0-3-directec4",
+          "proton-11.0-3-directec5",
+          "proton-11.0-3-directec6",
+          "proton-11.0-3-directec7",
+          "proton-11.0-3-directec8"
+        ],
+        "renames": {
+          "proton-11.0-3-directec8": "6ffcf339d10081480e8c33d9f551eb0f8554fea40393012face3aaea26b15b37"
+        }
       },
       {
-        "id": "fex-2612-directec2",
+        "id": "fex-2612-direct-ec",
         "kind": "fex",
-        "name": "FEX 2612 DirectEC",
-        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/fex-2612-directec2.wcp",
-        "sha256": "81f26413dde0b4b12f07703584c66c798d9f1940d51507bb129566324250a56a",
-        "bytes": 1891980,
+        "name": "FEX 2612-Direct'EC",
+        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/FEX-2612-DirectEC.wcp",
+        "sha256": "730fd4663bfceb6afd0a536cf73fb181789c69419646f277a7ce39c5bf850ff1",
+        "bytes": 1889439,
         "license": "MIT",
         "homepage": "https://github.com/FEX-Emu/FEX",
         "source": {
-          "name": "fex-2612",
+          "name": "FEX-2612-DirectEC",
           "repository": "https://github.com/FEX-Emu/FEX",
           "commit": "76adaa0f69d5534cd4d6978983d3a165ae39242c"
         },
-        "required": true
+        "required": true,
+        "replaces": [
+          "fex-2612-directec1",
+          "fex-2612-directec2",
+          "fex-2612-directec3"
+        ],
+        "renames": {
+          "fex-2612-directec3": "3f0ab19384d54bdb14a48fc696baa3ac69d998865a34763b85a462b6c3f9ab2b"
+        }
       },
       {
         "id": "fex-2612",
@@ -111,12 +140,12 @@
         "required": false
       },
       {
-        "id": "dxvk-3.2.1-directec2",
+        "id": "dxvk-3.2.1-direct-ec-v2",
         "kind": "dxvk",
-        "name": "DXVK 3.2.1 DirectEC",
-        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/dxvk-3.2.1-directec2.wcp",
-        "sha256": "8cebee621a71d0dd775824dec148fb7011b9245d620883644afcc36f8728a137",
-        "bytes": 10202454,
+        "name": "DXVK 3.2.1 Direct'EC-v2",
+        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/DXVK-3.2.1-DirectEC-v2.wcp",
+        "sha256": "501f562da145c6f1bd0949c17a1a844f780d587a7bb3104528b6da88d494b609",
+        "bytes": 10191041,
         "license": "Zlib",
         "homepage": "https://github.com/doitsujin/dxvk",
         "source": {
@@ -124,7 +153,21 @@
           "repository": "https://github.com/doitsujin/dxvk",
           "commit": "83247ae03db742faee609d31619a86dcdbfe0a3e"
         },
-        "required": true
+        "required": true,
+        "traits": [
+          "gpl",
+          "timeline-semaphore"
+        ],
+        "replaces": [
+          "dxvk-3.2.1-directec1",
+          "dxvk-3.2.1-directec2",
+          "dxvk-3.2.1-copies",
+          "dxvk-3.2.1-diag",
+          "dxvk-3.2.1-known"
+        ],
+        "renames": {
+          "dxvk-3.2.1-directec2": "8cebee621a71d0dd775824dec148fb7011b9245d620883644afcc36f8728a137"
+        }
       },
       {
         "id": "dxvk-3.2.1-arm64ec",
@@ -141,7 +184,11 @@
           "repository": "https://github.com/doitsujin/dxvk",
           "commit": "83247ae03db742faee609d31619a86dcdbfe0a3e"
         },
-        "required": false
+        "required": false,
+        "traits": [
+          "gpl",
+          "timeline-semaphore"
+        ]
       },
       {
         "id": "dxvk-gplasync-3.2.1-1-arm64ec",
@@ -153,7 +200,11 @@
         "license": "Zlib",
         "homepage": "https://gitlab.com/Ph42oN/dxvk-gplasync",
         "required": false,
-        "note": "Moins de saccades pendant la compilation des effets, au prix de quelques défauts d'affichage passagers."
+        "note": "Moins de saccades pendant la compilation des effets, au prix de quelques défauts d'affichage passagers.",
+        "traits": [
+          "gplasync",
+          "timeline-semaphore"
+        ]
       },
       {
         "id": "dxvk-3.1.1-arm64ec",
@@ -170,7 +221,11 @@
           "repository": "https://github.com/doitsujin/dxvk",
           "commit": "b1a1c99ab52b687cf950d62c88bc2fa316b41663"
         },
-        "required": false
+        "required": false,
+        "traits": [
+          "gpl",
+          "timeline-semaphore"
+        ]
       },
       {
         "id": "dxvk-2.7.1-arm64ec",
@@ -187,7 +242,11 @@
           "repository": "https://github.com/doitsujin/dxvk",
           "commit": "c3dd74be6baec53786d4e064a572185b70347a17"
         },
-        "required": false
+        "required": false,
+        "traits": [
+          "gpl",
+          "timeline-semaphore"
+        ]
       },
       {
         "id": "dxvk-2.4.1-arm64ec",
@@ -205,7 +264,11 @@
           "commit": "0cf05780abd7250c2cd713b7749cf32180157cf5"
         },
         "required": false,
-        "note": "Pour les téléphones plus anciens, ou si une version récente affiche mal un jeu."
+        "note": "Pour les téléphones plus anciens, ou si une version récente affiche mal un jeu.",
+        "traits": [
+          "gpl",
+          "binary-semaphore"
+        ]
       },
       {
         "id": "dxvk-3.2.1",
@@ -223,7 +286,11 @@
           "commit": "83247ae03db742faee609d31619a86dcdbfe0a3e"
         },
         "required": false,
-        "note": "Fichiers des auteurs, traduits pendant le jeu : plus lents que la version ARM64EC."
+        "note": "Fichiers des auteurs, traduits pendant le jeu : plus lents que la version ARM64EC.",
+        "traits": [
+          "gpl",
+          "timeline-semaphore"
+        ]
       },
       {
         "id": "vkd3d-proton-3.2-arm64ec",
@@ -240,7 +307,10 @@
           "repository": "https://github.com/HansKristian-Work/vkd3d-proton",
           "commit": "16ff748bd71a8662ac993fdf66f79370357608c4"
         },
-        "required": true
+        "required": true,
+        "traits": [
+          "timeline-semaphore"
+        ]
       },
       {
         "id": "vkd3d-proton-3.1-arm64ec",
@@ -257,7 +327,10 @@
           "repository": "https://github.com/HansKristian-Work/vkd3d-proton",
           "commit": "4522cc1a8b1347f1ab1b0f7b14a23ed9444d95d1"
         },
-        "required": false
+        "required": false,
+        "traits": [
+          "timeline-semaphore"
+        ]
       },
       {
         "id": "vkd3d-proton-2.14.1-arm64ec",
@@ -275,7 +348,10 @@
           "commit": "0d66699b1b1e250ef19d793f2649d9288b0808ff"
         },
         "required": false,
-        "note": "Pour les téléphones plus anciens, ou si une version récente affiche mal un jeu."
+        "note": "Pour les téléphones plus anciens, ou si une version récente affiche mal un jeu.",
+        "traits": [
+          "timeline-semaphore"
+        ]
       },
       {
         "id": "vkd3d-proton-3.2",
@@ -293,7 +369,10 @@
           "commit": "16ff748bd71a8662ac993fdf66f79370357608c4"
         },
         "required": false,
-        "note": "Fichiers des auteurs, traduits pendant le jeu : plus lents que la version ARM64EC."
+        "note": "Fichiers des auteurs, traduits pendant le jeu : plus lents que la version ARM64EC.",
+        "traits": [
+          "timeline-semaphore"
+        ]
       },
       {
         "id": "d7vk-2.5",
@@ -803,6 +882,264 @@
         "bytes": 1837888,
         "license": "Microsoft",
         "homepage": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+        "required": false
+      },
+      {
+        "id": "d3dcompiler-47-x86",
+        "kind": "windows-modules",
+        "name": "Compilateur de shaders 47 (32 bits)",
+        "url": "https://download.microsoft.com/download/B/0/C/B0C80BA3-8AD6-4958-810B-6882485230B5/standalonesdk/Installers/2630bae9681db6a9f6722366f47d055c.cab",
+        "sha256": "d0440eb81c532dc23639c0c63f2fcde9deddb23bb4cce01c19ac6b96cc3e269d",
+        "bytes": 1488323,
+        "license": "Microsoft",
+        "homepage": "https://developer.microsoft.com/windows/downloads/sdk-archive/",
+        "required": false
+      },
+      {
+        "id": "d3dcompiler-47-x64",
+        "kind": "windows-modules",
+        "name": "Compilateur de shaders 47 (64 bits)",
+        "url": "https://download.microsoft.com/download/B/0/C/B0C80BA3-8AD6-4958-810B-6882485230B5/standalonesdk/Installers/61d57a7a82309cd161a854a6f4619e52.cab",
+        "sha256": "f736e161547095bb8d98c636b85fdfeb4070fefeee3c3745db3ce88f6eb1d9de",
+        "bytes": 1776364,
+        "license": "Microsoft",
+        "homepage": "https://developer.microsoft.com/windows/downloads/sdk-archive/",
+        "required": false
+      },
+      {
+        "id": "d3dcompiler-46-x86",
+        "kind": "windows-modules",
+        "name": "Compilateur de shaders 46 (32 bits)",
+        "url": "https://download.microsoft.com/download/F/1/3/F1300C9C-A120-4341-90DF-8A52509B23AC/standalonesdk/Installers/2630bae9681db6a9f6722366f47d055c.cab",
+        "sha256": "359ff931beaeb24f0493099baceddfdb27876617dc5057e86742de652faf1d38",
+        "bytes": 1387877,
+        "license": "Microsoft",
+        "homepage": "https://developer.microsoft.com/windows/downloads/sdk-archive/",
+        "required": false
+      },
+      {
+        "id": "d3dcompiler-46-x64",
+        "kind": "windows-modules",
+        "name": "Compilateur de shaders 46 (64 bits)",
+        "url": "https://download.microsoft.com/download/F/1/3/F1300C9C-A120-4341-90DF-8A52509B23AC/standalonesdk/Installers/61d57a7a82309cd161a854a6f4619e52.cab",
+        "sha256": "e3e05076784fed086203eff7c5ff4b406bbd2e649fd938eb73c1b7d05f49cdfc",
+        "bytes": 1654595,
+        "license": "Microsoft",
+        "homepage": "https://developer.microsoft.com/windows/downloads/sdk-archive/",
+        "required": false
+      },
+      {
+        "id": "dxc",
+        "kind": "windows-modules",
+        "name": "Compilateur DirectX 12 (DXC)",
+        "url": "https://github.com/microsoft/DirectXShaderCompiler/releases/download/v1.10.2611/dxc_2026_11_26.zip",
+        "sha256": "c3a3a2ae487b80907671eb2b141749a875fe316f50de228d1bf20eb96374f113",
+        "bytes": 32522444,
+        "license": "NCSA, Microsoft",
+        "homepage": "https://github.com/microsoft/DirectXShaderCompiler",
+        "required": false
+      },
+      {
+        "id": "directstorage",
+        "kind": "windows-modules",
+        "name": "DirectStorage",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.direct3d.directstorage/1.4.0/microsoft.direct3d.directstorage.1.4.0.nupkg",
+        "sha256": "0838e7f71b14acfbd1ac7ecc5e943f6c95e4f4e679e8a67f8ff6e7c102414321",
+        "bytes": 4521454,
+        "license": "Microsoft",
+        "homepage": "https://www.nuget.org/packages/Microsoft.Direct3D.DirectStorage",
+        "required": false
+      },
+      {
+        "id": "xaudio2-redist",
+        "kind": "windows-modules",
+        "name": "XAudio 2.9 redistribuable",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.xaudio2.redist/1.2.13/microsoft.xaudio2.redist.1.2.13.nupkg",
+        "sha256": "bc83d03f6b8615742e583317360336905a104bfa4d30a4d05da65fca424840a2",
+        "bytes": 24018213,
+        "license": "Microsoft",
+        "homepage": "https://www.nuget.org/packages/Microsoft.XAudio2.Redist",
+        "required": false
+      },
+      {
+        "id": "openal",
+        "kind": "windows-modules",
+        "name": "OpenAL Soft",
+        "url": "https://github.com/kcat/openal-soft/releases/download/1.25.2/openal-soft-1.25.2-bin.zip",
+        "sha256": "67a0c4b800bd860c93c04f38caf8cbe4875f9c84700ac430efc451f70e265434",
+        "bytes": 18574944,
+        "license": "LGPL-2.0-or-later",
+        "homepage": "https://github.com/kcat/openal-soft",
+        "required": false
+      },
+      {
+        "id": "sdl2-x86",
+        "kind": "windows-modules",
+        "name": "SDL 2 (32 bits)",
+        "url": "https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10-win32-x86.zip",
+        "sha256": "d72b0728a315ab25ad43123b89baa2ab6fd7c335a43f737213685d29fd2aa4fe",
+        "bytes": 530617,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL",
+        "required": false
+      },
+      {
+        "id": "sdl2-x64",
+        "kind": "windows-modules",
+        "name": "SDL 2 (64 bits)",
+        "url": "https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10-win32-x64.zip",
+        "sha256": "6cf9706eefd0a4a06dc764007934d428afaf029fabdd408a9e646048c91e18fb",
+        "bytes": 608965,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL",
+        "required": false
+      },
+      {
+        "id": "sdl2-image-x86",
+        "kind": "windows-modules",
+        "name": "SDL 2 Image (32 bits)",
+        "url": "https://github.com/libsdl-org/SDL_image/releases/download/release-2.8.12/SDL2_image-2.8.12-win32-x86.zip",
+        "sha256": "60e36765ccd550eb9cedac9d9f45375faa359aab5f3fb3e9f82355d0d593c957",
+        "bytes": 1218624,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL_image",
+        "required": false
+      },
+      {
+        "id": "sdl2-image-x64",
+        "kind": "windows-modules",
+        "name": "SDL 2 Image (64 bits)",
+        "url": "https://github.com/libsdl-org/SDL_image/releases/download/release-2.8.12/SDL2_image-2.8.12-win32-x64.zip",
+        "sha256": "a85aa359f0d7cf0c7e0586deee464982e4433e63fba407911dd802459f967f5f",
+        "bytes": 1572805,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL_image",
+        "required": false
+      },
+      {
+        "id": "sdl2-mixer-x86",
+        "kind": "windows-modules",
+        "name": "SDL 2 Mixer (32 bits)",
+        "url": "https://github.com/libsdl-org/SDL_mixer/releases/download/release-2.8.2/SDL2_mixer-2.8.2-win32-x86.zip",
+        "sha256": "53f2944ac69acf8f7569a3dfea059d8f3b25a14c43e2f090a0299a765458cabd",
+        "bytes": 940148,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL_mixer",
+        "required": false
+      },
+      {
+        "id": "sdl2-mixer-x64",
+        "kind": "windows-modules",
+        "name": "SDL 2 Mixer (64 bits)",
+        "url": "https://github.com/libsdl-org/SDL_mixer/releases/download/release-2.8.2/SDL2_mixer-2.8.2-win32-x64.zip",
+        "sha256": "35ce438e9925a5a037f541528ebf1dd24e1d012b427c550b0963cc77b5f76c07",
+        "bytes": 996285,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL_mixer",
+        "required": false
+      },
+      {
+        "id": "sdl2-ttf-x86",
+        "kind": "windows-modules",
+        "name": "SDL 2 TTF (32 bits)",
+        "url": "https://github.com/libsdl-org/SDL_ttf/releases/download/release-2.24.0/SDL2_ttf-2.24.0-win32-x86.zip",
+        "sha256": "d76f62f4810becf4c301704cdee86474a95f12b6750ee290cbaaa5be4a6cdd9e",
+        "bytes": 710433,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL_ttf",
+        "required": false
+      },
+      {
+        "id": "sdl2-ttf-x64",
+        "kind": "windows-modules",
+        "name": "SDL 2 TTF (64 bits)",
+        "url": "https://github.com/libsdl-org/SDL_ttf/releases/download/release-2.24.0/SDL2_ttf-2.24.0-win32-x64.zip",
+        "sha256": "8d72240aafc783d37d6cf960b1a2138e6ca4eb0c1b5b9a9e71ea299d1ef27ef9",
+        "bytes": 844196,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL_ttf",
+        "required": false
+      },
+      {
+        "id": "sdl2-net-x86",
+        "kind": "windows-modules",
+        "name": "SDL 2 Net (32 bits)",
+        "url": "https://github.com/libsdl-org/SDL_net/releases/download/release-2.4.0/SDL2_net-2.4.0-win32-x86.zip",
+        "sha256": "937896641c77890e3b6f41c9b06ed4b460f8ab5b801b4e7a5c94f7282aefc137",
+        "bytes": 50859,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL_net",
+        "required": false
+      },
+      {
+        "id": "sdl2-net-x64",
+        "kind": "windows-modules",
+        "name": "SDL 2 Net (64 bits)",
+        "url": "https://github.com/libsdl-org/SDL_net/releases/download/release-2.4.0/SDL2_net-2.4.0-win32-x64.zip",
+        "sha256": "6551f0b4a33073c297e1d343f2d8ca01e68863f66241e3e425345913b27d3fd9",
+        "bytes": 58338,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL_net",
+        "required": false
+      },
+      {
+        "id": "sdl3-x86",
+        "kind": "windows-modules",
+        "name": "SDL 3 (32 bits)",
+        "url": "https://github.com/libsdl-org/SDL/releases/download/release-3.4.22/SDL3-3.4.22-win32-x86.zip",
+        "sha256": "e6b549abf20568a9c841fe75bc8a44452620ce1d464707de344a9a7de1d9828b",
+        "bytes": 1000685,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL",
+        "required": false
+      },
+      {
+        "id": "sdl3-x64",
+        "kind": "windows-modules",
+        "name": "SDL 3 (64 bits)",
+        "url": "https://github.com/libsdl-org/SDL/releases/download/release-3.4.22/SDL3-3.4.22-win32-x64.zip",
+        "sha256": "274a51d063f1e66dc4a529af80e52e5f9de382be3f045b84f0560d76b277f417",
+        "bytes": 1168379,
+        "license": "Zlib",
+        "homepage": "https://github.com/libsdl-org/SDL",
+        "required": false
+      },
+      {
+        "id": "sdl-1.2-x86",
+        "kind": "windows-modules",
+        "name": "SDL 1.2 (32 bits)",
+        "url": "https://www.libsdl.org/release/SDL-1.2.15-win32.zip",
+        "sha256": "a28bbe38714ef7817b1c1e8082a48f391f15e4043402444b783952fca939edc1",
+        "bytes": 139948,
+        "license": "LGPL-2.1",
+        "homepage": "https://www.libsdl.org/",
+        "required": false
+      },
+      {
+        "id": "sdl-1.2-x64",
+        "kind": "windows-modules",
+        "name": "SDL 1.2 (64 bits)",
+        "url": "https://www.libsdl.org/release/SDL-1.2.15-win32-x64.zip",
+        "sha256": "80dc73a71aed31596faaf5e2ed081363e6604fd2d08353855390b2dd5f0f6626",
+        "bytes": 138636,
+        "license": "LGPL-2.1",
+        "homepage": "https://www.libsdl.org/",
+        "required": false
+      },
+      {
+        "id": "xgameruntime-x64",
+        "kind": "windows-modules",
+        "name": "XGameRuntime 10002.7874 Direct'EC",
+        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/XGameRuntime-10002.7874-DirectEC.zip",
+        "sha256": "4c72bc9299072289e612f86581e86e9afd1dd73fddbc7b5b10313cec144d79d0",
+        "bytes": 187658,
+        "license": "LGPL-2.1-or-later",
+        "homepage": "https://github.com/xodus-gaming/xgameruntime",
+        "source": {
+          "name": "XGameRuntime-10002.7874-DirectEC",
+          "repository": "https://github.com/xodus-gaming/xgameruntime",
+          "commit": "be461f11f0602a8659e33efe7e2e098a1dda4d42"
+        },
         "required": false
       },
       {
