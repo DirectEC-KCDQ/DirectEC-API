@@ -25,7 +25,7 @@
   ],
   "catalog": {
     "schema": 1,
-    "revision": 13,
+    "revision": 16,
     "components": [
       {
         "id": "proton-11.0-3-directec5",
@@ -44,12 +44,12 @@
         "required": true
       },
       {
-        "id": "fex-2612-directec1",
+        "id": "fex-2612-directec2",
         "kind": "fex",
         "name": "FEX 2612 DirectEC",
-        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/fex-2612-directec1.wcp",
-        "sha256": "e79da58d151428bddb5d2103947e0b87d6c03c00677dba662504e4b9e4ae3e25",
-        "bytes": 1300822,
+        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/fex-2612-directec2.wcp",
+        "sha256": "81f26413dde0b4b12f07703584c66c798d9f1940d51507bb129566324250a56a",
+        "bytes": 1891980,
         "license": "MIT",
         "homepage": "https://github.com/FEX-Emu/FEX",
         "source": {
@@ -111,6 +111,22 @@
         "required": false
       },
       {
+        "id": "dxvk-3.2.1-directec2",
+        "kind": "dxvk",
+        "name": "DXVK 3.2.1 DirectEC",
+        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/dxvk-3.2.1-directec2.wcp",
+        "sha256": "8cebee621a71d0dd775824dec148fb7011b9245d620883644afcc36f8728a137",
+        "bytes": 10202454,
+        "license": "Zlib",
+        "homepage": "https://github.com/doitsujin/dxvk",
+        "source": {
+          "name": "dxvk-3.2.1",
+          "repository": "https://github.com/doitsujin/dxvk",
+          "commit": "83247ae03db742faee609d31619a86dcdbfe0a3e"
+        },
+        "required": true
+      },
+      {
         "id": "dxvk-3.2.1-arm64ec",
         "kind": "dxvk",
         "name": "DXVK 3.2.1 (ARM64EC)",
@@ -125,7 +141,7 @@
           "repository": "https://github.com/doitsujin/dxvk",
           "commit": "83247ae03db742faee609d31619a86dcdbfe0a3e"
         },
-        "required": true
+        "required": false
       },
       {
         "id": "dxvk-gplasync-3.2.1-1-arm64ec",
@@ -296,6 +312,270 @@
         },
         "required": false,
         "note": "Pour les jeux d'avant 2001 environ."
+      },
+      {
+        "id": "turnip-27.0.0-v41",
+        "kind": "gpu-driver",
+        "name": "Turnip Gen8 V41",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_Gen8_V41.zip",
+        "sha256": "7de273e2f306beaa3134d64e922f15ddd0a4a841a062e81b1d8a4877b4ae6906",
+        "bytes": 2589370,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 8"
+      },
+      {
+        "id": "turnip-27.0.0-v41-patched",
+        "kind": "gpu-driver",
+        "name": "Turnip Gen8 V41 Patched",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_Gen8_V41_patched.zip",
+        "sha256": "aa9a0bef9138a30a81b0036ee661e8878e463e14cf5aa8db72bc066ea35e55e2",
+        "bytes": 2621108,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": true,
+        "gpu": "Adreno (TM) 8",
+        "note": "Conseillé par son auteur pour les gros jeux."
+      },
+      {
+        "id": "turnip-27.0.0-r4-oneui",
+        "kind": "gpu-driver",
+        "name": "Turnip 27.0.0 R4 (One UI)",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_v27.0.0-R4-Oneui.zip",
+        "sha256": "d76551863ced6e311bbaa906ba1213a09573b3f33b608f09f9de97fed1c6de51",
+        "bytes": 2588479,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+        "note": "Pour les téléphones Samsung (One UI)."
+      },
+      {
+        "id": "turnip-27.0.0-r4-unified",
+        "kind": "gpu-driver",
+        "name": "Turnip 27.0.0 R4 (Unified)",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_v27.0.0-R4-Unified.zip",
+        "sha256": "ca48c45e297cd8d946d07eadb06758d861d710fd58747b379357849f7218fb4e",
+        "bytes": 2621110,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+        "note": "Un seul pilote pour les Adreno 6xx et 7xx."
+      },
+      {
+        "id": "turnip-27.0.0-r4",
+        "kind": "gpu-driver",
+        "name": "Turnip 27.0.0 R4",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27-r4/Turnip_v27.0.0-R4.zip",
+        "sha256": "d4405b137f5938ee5de11f70a718bd81786d1607420e205d62ad35d63ea4aed6",
+        "bytes": 2588336,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      },
+      {
+        "id": "turnip-27.0.0-r4-patched",
+        "kind": "gpu-driver",
+        "name": "Turnip 27.0.0 R4 Patched",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R4-patch/Turnip_v27.0.0-R4-patch.zip",
+        "sha256": "59e779c26558590b649e29322015ec073714589eecc4be0424b285d814011c32",
+        "bytes": 2589838,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+        "note": "Pour les jeux Capcom récents (RE Engine) sur Adreno 7xx."
+      },
+      {
+        "id": "turnip-27.0.0-r3",
+        "kind": "gpu-driver",
+        "name": "Turnip 27.0.0 R3",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v40/Turnip_v27.0.0-R3.zip",
+        "sha256": "3a3da776b614550fe8822363bfe7bacca8bc22a5e743d221c196333a54a07add",
+        "bytes": 2591380,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      },
+      {
+        "id": "turnip-27.0.0-v39",
+        "kind": "gpu-driver",
+        "name": "Turnip Gen8 V39",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v39/Turnip_Gen8_V39.zip",
+        "sha256": "572e415c11b636ea2a4c4968c60a9b24e459302549c8ea38e814dbd07e40654d",
+        "bytes": 2668050,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 8"
+      },
+      {
+        "id": "turnip-27.0.0-v39-patched",
+        "kind": "gpu-driver",
+        "name": "Turnip Gen8 V39 Patched",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v39/Turnip_Gen8_V39_Patched.zip",
+        "sha256": "bd457b30f195cf93a334b5302c221b1b5cb59c79c485935decf95d560a38c8a2",
+        "bytes": 2705084,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 8",
+        "note": "Conseillé par son auteur pour les gros jeux."
+      },
+      {
+        "id": "turnip-27.0.0-r2-oneui",
+        "kind": "gpu-driver",
+        "name": "Turnip 27.0.0 R2 (One UI)",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v39/Turnip_v27.0.0-R2-Oneui.zip",
+        "sha256": "a397a00394aab5a5acc2901d98c98dcf9d2ac4169f12464d654eb51dab92ac03",
+        "bytes": 2663729,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+        "note": "Pour les téléphones Samsung (One UI)."
+      },
+      {
+        "id": "turnip-27.0.0-r2",
+        "kind": "gpu-driver",
+        "name": "Turnip 27.0.0 R2",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v39/Turnip_v27.0.0-R2.zip",
+        "sha256": "8d30be022582d0c03b1918c019540491d00439e14e9e5e1359fe0bb19004f781",
+        "bytes": 2663719,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      },
+      {
+        "id": "turnip-27.0.0-v38",
+        "kind": "gpu-driver",
+        "name": "Turnip Gen8 V38",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R1/Turnip_Gen8_V38.zip",
+        "sha256": "642cb514534dc6b712ce0fb16aa76db566359b6c8542f0577f8ba6dd3aff8674",
+        "bytes": 2765405,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 8"
+      },
+      {
+        "id": "turnip-27.0.0-v38-patched",
+        "kind": "gpu-driver",
+        "name": "Turnip Gen8 V38 Patched",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R1/Turnip_Gen8_V38_Patched.zip",
+        "sha256": "2bbb279a3da7680503a54a51a3051c7a4302c8fb2a089f8b183b4b5d6ba9ac17",
+        "bytes": 2805553,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 8",
+        "note": "Conseillé par son auteur pour les gros jeux."
+      },
+      {
+        "id": "turnip-27.0.0-r1-oneui",
+        "kind": "gpu-driver",
+        "name": "Turnip 27.0.0 R1 (One UI)",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R1/Turnip_v27.0.0-R1-Oneui.zip",
+        "sha256": "e5b6ac03977cfbfb26608eefcbfc5117ed2189db1ddc1687aa98ea84a3429784",
+        "bytes": 2764954,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+        "note": "Pour les téléphones Samsung (One UI)."
+      },
+      {
+        "id": "turnip-27.0.0-r1",
+        "kind": "gpu-driver",
+        "name": "Turnip 27.0.0 R1",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.0.0-R1/Turnip_v27.0.0-R1.zip",
+        "sha256": "07938ef843a73dd47ebb88ba9c2d3bca011667bd2b657e3b4a75d9ba8ed591a0",
+        "bytes": 2765466,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      },
+      {
+        "id": "wn-turnip-1.19-p",
+        "kind": "gpu-driver",
+        "name": "WN-Turnip 1.19 p",
+        "url": "https://github.com/WinNative-Emu/Drivers/releases/download/v1.19/WN-Turnip-1.19-p_Axxx.zip",
+        "sha256": "661f66161fc8a029b2668e261c6fa9d5b86754e413cb314300afe8137908ea18",
+        "bytes": 2667492,
+        "license": "MIT AND GPL-3.0",
+        "homepage": "https://github.com/WinNative-Emu/Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7|Adreno (TM) 8",
+        "note": "Alternative à Turnip V41, version performances."
+      },
+      {
+        "id": "wn-turnip-1.19-b",
+        "kind": "gpu-driver",
+        "name": "WN-Turnip 1.19 b",
+        "url": "https://github.com/WinNative-Emu/Drivers/releases/download/v1.19/WN-Turnip-1.19-b_Axxx.zip",
+        "sha256": "1a4fbae36c0062826b93179e99be00b3679b945dcd7fc7b062ba1db54e3cf55c",
+        "bytes": 2666244,
+        "license": "MIT AND GPL-3.0",
+        "homepage": "https://github.com/WinNative-Emu/Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7|Adreno (TM) 8",
+        "note": "Alternative à Turnip V41, version équilibrée."
+      },
+      {
+        "id": "turnip-26.3.0-v37",
+        "kind": "gpu-driver",
+        "name": "Turnip Gen8 V37",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_Gen8_V37.zip",
+        "sha256": "d0335542ec996fe33e83dfbec0d86aed301da95d22b671a88b40a4722d115b48",
+        "bytes": 2767183,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 8"
+      },
+      {
+        "id": "turnip-26.3.0-v37-patched",
+        "kind": "gpu-driver",
+        "name": "Turnip Gen8 V37 Patched",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_Gen8_V37_patch.zip",
+        "sha256": "c03b5791610edfc9a9b1f42faeef6b37b07b332a0d5e3a29baf6ddc0a82e0dac",
+        "bytes": 2802362,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 8",
+        "note": "Conseillé par son auteur pour les gros jeux."
+      },
+      {
+        "id": "turnip-26.3.0-r6-oneui",
+        "kind": "gpu-driver",
+        "name": "Turnip 26.3.0 R6 (One UI)",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_v26.3.0-R6-Oneui.zip",
+        "sha256": "cee99a8d5293bdd511997404665e9c213e8b607e55daa8de56cff52292c7b9dd",
+        "bytes": 2762371,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+        "note": "Pour les téléphones Samsung (One UI)."
+      },
+      {
+        "id": "turnip-26.3.0-r6",
+        "kind": "gpu-driver",
+        "name": "Turnip 26.3.0 R6",
+        "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_v26.3.0-R6.zip",
+        "sha256": "5fa2305eb9eff64d9347a670e6ca5ef7c518f60e9e782a4db7ee5588c9852d81",
+        "bytes": 2762434,
+        "license": "MIT",
+        "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+        "required": false,
+        "gpu": "Adreno (TM) 6|Adreno (TM) 7"
       },
       {
         "id": "turnip-26.0.0-r8",

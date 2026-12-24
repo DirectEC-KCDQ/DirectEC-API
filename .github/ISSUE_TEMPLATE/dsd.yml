@@ -1,0 +1,26 @@
+name: Envoyer des shaders
+description: Direct Shaders Delivery, pour épargner des saccades aux autres joueurs
+title: "[DSD] "
+labels: ["dsd"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dans DirectEC : page du jeu, **Gérer les shaders**, puis **Envoyer à la bibliothèque**.
+        Choisis ici le fichier `.zip` que DirectEC vient d'enregistrer : la réponse arrive en quelques minutes.
+
+        N'envoie que les shaders de ton propre jeu. Le fichier et ton nom GitHub sont publics sur cette page.
+  - type: upload
+    id: file
+    attributes:
+      label: Ton fichier .zip
+      description: Rien d'autre n'est nécessaire.
+    validations:
+      required: true
+      accept: ".zip"
+  - type: textarea
+    id: note
+    attributes:
+      label: Un mot à ajouter ?
+      description: Facultatif, écris ce que tu veux.
+      placeholder: "Shaders de Naruto Storm 4, Samsung S26"

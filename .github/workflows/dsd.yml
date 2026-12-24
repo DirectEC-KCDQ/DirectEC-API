@@ -1,0 +1,110 @@
+# SPDX-License-Identifier: LicenseRef-DirectEC-Proprietary
+# Copyright (c) 2026 Spetnaz971. All rights reserved.
+name: DSD
+
+on:
+  issues:
+    types: [opened, reopened, edited]
+  issue_comment:
+    types: [created]
+
+permissions: {}
+
+concurrency:
+  group: dsd-${{ github.event.issue.number }}
+
+jobs:
+  check:
+    if: >-
+      github.event.issue.state == 'open' && !github.event.issue.pull_request &&
+      (github.event_name == 'issues' || github.event.comment.user.id == github.event.issue.user.id) &&
+      (startsWith(github.event.issue.title, '[DSD]') ||
+      contains(github.event.issue.labels.*.name, 'dsd') ||
+      contains(github.event.issue.body, 'directec-shaders'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      issues: read
+    outputs:
+      outcome: ${{ steps.verify.outputs.outcome || steps.take.outputs.outcome }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Take the file
+        id: take
+        run: python3 tools/dsd_intake.py take "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/shaders.zip"
+      - name: Fetch the tool
+        if: steps.take.outputs.outcome == 'ready'
+        run: bash tools/fetch_dsd.sh "$RUNNER_TEMP/dsd"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+        if: steps.take.outputs.outcome == 'ready'
+        id: validator
+        with:
+          path: ~/spirv-val
+          key: spirv-val-${{ hashFiles('tools/build_spirv_val.sh') }}
+      - name: Build the validator of Khronos
+        if: steps.take.outputs.outcome == 'ready' && steps.validator.outputs.cache-hit != 'true'
+        run: bash tools/build_spirv_val.sh ~/spirv-val
+      - name: Check everything in the file
+        if: steps.take.outputs.outcome == 'ready'
+        id: verify
+        run: env -u GH_TOKEN python3 tools/dsd_intake.py verify "$RUNNER_TEMP/dsd" ~/spirv-val "$RUNNER_TEMP/shaders.zip"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: steps.verify.outputs.outcome == 'ready'
+        with:
+          name: shaders
+          path: ${{ runner.temp }}/shaders.zip
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: check
+    if: needs.check.outputs.outcome == 'ready'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      actions: read
+      contents: write
+    outputs:
+      report: ${{ steps.publish.outputs.report }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Fetch the tool
+        run: bash tools/fetch_dsd.sh "$RUNNER_TEMP/dsd"
+      - name: Take the file that was checked
+        run: gh run download "$GITHUB_RUN_ID" --name shaders --dir "$RUNNER_TEMP/in"
+      - name: Count and publish
+        id: publish
+        env:
+          DSD_SIGNING_KEY: ${{ secrets.DSD_SIGNING_KEY }}
+          CONTRIBUTOR: ${{ github.event.issue.user.id }}
+        run: |
+          report=$(bash tools/publish_dsd.sh "$RUNNER_TEMP/dsd" "$RUNNER_TEMP/in/shaders.zip" "$CONTRIBUTOR")
+          echo "report=$report" >> "$GITHUB_OUTPUT"
+
+  answer:
+    needs: [check, publish]
+    if: always() && needs.check.result != 'skipped' && needs.check.outputs.outcome != 'none'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Answer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ISSUE: ${{ github.event.issue.number }}
+          OUTCOME: ${{ (needs.check.result != 'success' || !contains('success skipped', needs.publish.result)) && 'failed' || needs.check.outputs.outcome }}
+          REPORT: ${{ needs.publish.outputs.report }}
+        run: python3 tools/dsd_intake.py answer "$ISSUE" "$OUTCOME" "$REPORT"
