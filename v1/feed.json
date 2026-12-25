@@ -33,7 +33,7 @@
   ],
   "catalog": {
     "schema": 1,
-    "revision": 20,
+    "revision": 21,
     "components": [
       {
         "id": "proton-11.0-3_direct-ec-v8",
@@ -885,6 +885,17 @@
         "required": false
       },
       {
+        "id": "vb6",
+        "kind": "windows-modules",
+        "name": "Visual Basic 6",
+        "url": "https://download.microsoft.com/download/vb60pro/install/6/win98me/en-us/vbrun60.exe",
+        "sha256": "ab0220420f5af23898b6a29861d0c4e0702990d6048ea9b40dc7935c7d6228db",
+        "bytes": 1067688,
+        "license": "Microsoft",
+        "homepage": "https://learn.microsoft.com/previous-versions/visualstudio/visual-basic-6/visual-basic-6-support-policy",
+        "required": false
+      },
+      {
         "id": "d3dcompiler-47-x86",
         "kind": "windows-modules",
         "name": "Compilateur de shaders 47 (32 bits)",
@@ -1155,21 +1166,22 @@
         "note": "Pour les programmes et les jeux .NET ou XNA, et pour Epic Games."
       },
       {
-        "id": "optiscaler-0.9.5",
+        "id": "fsr-4.1.2-amd",
         "kind": "upscaler",
-        "name": "OptiScaler 0.9.5",
-        "url": "https://github.com/optiscaler/OptiScaler/releases/download/v0.9.5/Optiscaler_0.9.5-final.20261116.7z",
-        "sha256": "77e3ed76bed04e1fb32bacb5a72799ff172f3da22ed5231c0cf3e84fe6761662",
-        "bytes": 70418897,
-        "license": "GPL-3.0",
-        "homepage": "https://github.com/optiscaler/OptiScaler",
+        "name": "FSR 4.1.2 Lite et FSR 3.1 (AMD)",
+        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/FSR-4.1.2-AMD.zip",
+        "origin": "https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/raw/v2.4.0/Kits/FidelityFX/signedbin/amd_fidelityfx_upscaler_dx12.dll",
+        "sha256": "febe4562812b0afbc9e5c58a1a9e3702c97e11305c3e14171030909fe868f2cd",
+        "bytes": 33671874,
+        "license": "AMD FSR SDK",
+        "homepage": "https://gpuopen.com/amd-fsr-sdk/",
         "source": {
-          "name": "optiscaler-0.9.5",
-          "repository": "https://github.com/optiscaler/OptiScaler",
-          "commit": "90d9568d576d93ebb2d6c1c207596d21e9900651"
+          "name": "amd-fsr-sdk-2.4.0",
+          "repository": "https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK",
+          "commit": "7539ae8b6568ad29ed78a753404351daf3b5cca7"
         },
         "required": false,
-        "note": "Fait tourner le FSR d'AMD dans les jeux qui proposent le DLSS. À activer dans « Moteur PC », « Remplacer le DLSS »."
+        "note": "Fichier officiel signé par AMD, pour les jeux qui proposent le DLSS. À activer dans « Moteur PC », « Remplacer le DLSS »."
       }
     ]
   }
