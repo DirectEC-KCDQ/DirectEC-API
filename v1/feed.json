@@ -33,7 +33,7 @@
   ],
   "catalog": {
     "schema": 1,
-    "revision": 21,
+    "revision": 22,
     "components": [
       {
         "id": "proton-11.0-3_direct-ec-v8",
@@ -973,6 +973,72 @@
         "required": false
       },
       {
+        "id": "richedit",
+        "kind": "windows-modules",
+        "name": "Texte enrichi de Microsoft",
+        "url": "https://catalog.s.download.windowsupdate.com/msdownload/update/v3-19990518/cabpool/windowsserver2003.windowsxp-kb918118-x64-enu_511b3a0d257eca5f29518588b8988937640bb83e.exe",
+        "sha256": "441daa4ca9c56f454bab99d914da5b2f42a0136dbf791b3d50da42d01e1f2570",
+        "bytes": 3076408,
+        "license": "Microsoft",
+        "homepage": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB918118",
+        "required": false
+      },
+      {
+        "id": "sqlite3-x86",
+        "kind": "windows-modules",
+        "name": "SQLite 3 (32 bits)",
+        "url": "https://www.sqlite.org/2026/sqlite-dll-win-x86-3550000.zip",
+        "sha256": "21ab280aafeb868b02778d38254ddd942bee70c2129d744604e13ec4e0b59ef0",
+        "bytes": 1155871,
+        "license": "Domaine public",
+        "homepage": "https://www.sqlite.org/",
+        "required": false
+      },
+      {
+        "id": "sqlite3-x64",
+        "kind": "windows-modules",
+        "name": "SQLite 3 (64 bits)",
+        "url": "https://www.sqlite.org/2026/sqlite-dll-win-x64-3550000.zip",
+        "sha256": "7a33322371a02704554eace07eeb93d05f424533bd58ca4208c982d944e5e046",
+        "bytes": 1482779,
+        "license": "Domaine public",
+        "homepage": "https://www.sqlite.org/",
+        "required": false
+      },
+      {
+        "id": "lavfilters-x86",
+        "kind": "windows-modules",
+        "name": "LAV Filters (32 bits)",
+        "url": "https://github.com/Nevcairiel/LAVFilters/releases/download/0.83/LAVFilters-0.83-x86.zip",
+        "sha256": "8189505b593f25ff939f4a070135ec09f417d1d505012f79f43cbb247c7f21b2",
+        "bytes": 11312862,
+        "license": "GPL-2.0",
+        "homepage": "https://github.com/Nevcairiel/LAVFilters",
+        "required": false
+      },
+      {
+        "id": "lavfilters-x64",
+        "kind": "windows-modules",
+        "name": "LAV Filters (64 bits)",
+        "url": "https://github.com/Nevcairiel/LAVFilters/releases/download/0.83/LAVFilters-0.83-x64.zip",
+        "sha256": "0126982f47157bb86a6dbb43c4f332f7f98beba9ad552c19b65f9db2e7d4f186",
+        "bytes": 11924723,
+        "license": "GPL-2.0",
+        "homepage": "https://github.com/Nevcairiel/LAVFilters",
+        "required": false
+      },
+      {
+        "id": "quicktime72",
+        "kind": "windows-modules",
+        "name": "QuickTime 7.2",
+        "url": "https://secure-appldnld.apple.com/QuickTime/061-2915.20070710.pO94c/QuickTimeInstaller.exe",
+        "sha256": "a42b93531910bdf1539cc5ae3199ade5a1ca63fd4ac971df74c345d8e1ee6593",
+        "bytes": 20256064,
+        "license": "Apple",
+        "homepage": "https://support.apple.com/quicktime",
+        "required": false
+      },
+      {
         "id": "openal",
         "kind": "windows-modules",
         "name": "OpenAL Soft",
@@ -1152,6 +1218,23 @@
           "commit": "be461f11f0602a8659e33efe7e2e098a1dda4d42"
         },
         "required": false
+      },
+      {
+        "id": "egl25-26.3.3",
+        "kind": "opengl",
+        "name": "EGL25 26.3.3 Direct'EC",
+        "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/EGL25-26.3.3-DirectEC.wcp",
+        "sha256": "23bea07fb05c5dc9cfd018e6a1e10dcf50458b6e77d6e819beb7564d3f0c1a4f",
+        "bytes": 3507011,
+        "license": "MIT",
+        "homepage": "https://gitlab.freedesktop.org/mesa/mesa",
+        "source": {
+          "name": "EGL25-26.3.3-DirectEC",
+          "repository": "https://gitlab.freedesktop.org/mesa/mesa",
+          "commit": "fdf425f62482414d8de33b623f2519819b5cb6a0"
+        },
+        "required": false,
+        "note": "Pour les jeux OpenGL, comme les plus anciens."
       },
       {
         "id": "wine-mono-10.4.1",
