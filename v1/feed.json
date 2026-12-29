@@ -2,6 +2,33 @@
   "schema": 1,
   "news": [
     {
+      "id": "v3.1.6-original",
+      "date": "2026-12-29",
+      "title": "Direct’EC 3.1.6 · Opti’FrameGen ×2 et ×3 · Original",
+      "version": "3.1.6",
+      "page": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.6/DirectEC-3.1.6-Original.apk",
+      "files": [],
+      "text": "Original (com.direct.EC). Depuis la 3.1.5, installez une seule fois la même variante sans désinstaller Direct’EC. Les prochaines mises à jour seront sélectionnées selon le package installé dans « Vérifier les mises à jour »."
+    },
+    {
+      "id": "v3.1.6-redmagic",
+      "date": "2026-12-29",
+      "title": "Direct’EC 3.1.6 · Opti’FrameGen ×2 et ×3 · REDMAGIC",
+      "version": "3.1.6",
+      "page": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.6/DirectEC-3.1.6-REDMAGIC.apk",
+      "files": [],
+      "text": "REDMAGIC (com.miHoYo.Yuanshen). Depuis la 3.1.5, installez une seule fois la même variante sans désinstaller Direct’EC. Les prochaines mises à jour seront sélectionnées selon le package installé dans « Vérifier les mises à jour »."
+    },
+    {
+      "id": "v3.1.6-antutu",
+      "date": "2026-12-29",
+      "title": "Direct’EC 3.1.6 · Opti’FrameGen ×2 et ×3 · AnTuTu",
+      "version": "3.1.6",
+      "page": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.6/DirectEC-3.1.6-AnTuTu.apk",
+      "files": [],
+      "text": "AnTuTu (com.antutu.ABenchMark). Depuis la 3.1.5, installez une seule fois la même variante sans désinstaller Direct’EC. Les prochaines mises à jour seront sélectionnées selon le package installé dans « Vérifier les mises à jour »."
+    },
+    {
       "id": "v3.1.4-stable",
       "date": "2026-12-29",
       "title": "Direct’EC 3.1.4 · Android ARM64",
@@ -1337,10 +1364,24 @@
       }
     ]
   },
-  "update": {
-    "version": "3.1.5",
-    "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.5/DirectEC-3.1.5-Original.apk",
-    "sha256": "1ad0ab5767e942594c40262e4e8b5167cc24184a14553c14df15af7ba30f6819",
-    "bytes": 49171831
+  "updates": {
+    "com.direct.EC": {
+      "version": "3.1.6",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.6/DirectEC-3.1.6-Original.apk",
+      "sha256": "4f60b0e3cb2ef2b9b2072762fb1a0cdd63a8f1cf5da17eff8bdb7ff7b3bcd808",
+      "bytes": 49147056
+    },
+    "com.miHoYo.Yuanshen": {
+      "version": "3.1.6",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.6/DirectEC-3.1.6-REDMAGIC.apk",
+      "sha256": "edcc8c627dbc91aee5e108ea2a23f37fa0dc36ae87e44c7eb26b1414901ea23c",
+      "bytes": 49147056
+    },
+    "com.antutu.ABenchMark": {
+      "version": "3.1.6",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.6/DirectEC-3.1.6-AnTuTu.apk",
+      "sha256": "714c41fc218545b82ad9fb149a33259171e9612007e6a510b9568eca8e0ce48f",
+      "bytes": 49147056
+    }
   }
 }
