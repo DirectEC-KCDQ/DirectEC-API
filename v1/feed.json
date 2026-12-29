@@ -1338,9 +1338,9 @@
     ]
   },
   "update": {
-    "version": "3.1.4",
-    "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.4-stable/DirectEC-3.1.4-Original.apk",
-    "sha256": "38ec15ba1b5e61aa93d11541a209a9b66c0cf90615ec5da6c7558255313a93df",
-    "bytes": 49147255
+    "version": "3.1.5",
+    "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.5/DirectEC-3.1.5-Original.apk",
+    "sha256": "1ad0ab5767e942594c40262e4e8b5167cc24184a14553c14df15af7ba30f6819",
+    "bytes": 49171831
   }
 }
