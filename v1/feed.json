@@ -2,6 +2,15 @@
   "schema": 1,
   "news": [
     {
+      "id": "v3.1.4-stable",
+      "date": "2026-12-29",
+      "title": "Direct’EC 3.1.4 · Android ARM64",
+      "version": "3.1.4",
+      "page": "https://github.com/DirectEC-KCDQ/DirectEC/releases/tag/v3.1.4-stable",
+      "files": [],
+      "text": "Steam reprend les téléchargements interrompus et retrouve son logo d’origine. Mono 10.4.1 est disponible dans Composants. Depuis la version 3.1.3 Original, ouvrez Mises à jour puis Vérifier maintenant. Pour REDMAGIC, AnTuTu ou la préversion 3.1.4, ouvrez la page GitHub et téléchargez la même variante que celle déjà installée."
+    },
+    {
       "id": "tools",
       "date": "2026-12-24",
       "title": "Outils",
@@ -1327,5 +1336,11 @@
         "note": "Fichier officiel signé par AMD, pour les jeux qui proposent le DLSS. À activer dans « Moteur PC », « Remplacer le DLSS »."
       }
     ]
+  },
+  "update": {
+    "version": "3.1.4",
+    "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.4-stable/DirectEC-3.1.4-Original.apk",
+    "sha256": "38ec15ba1b5e61aa93d11541a209a9b66c0cf90615ec5da6c7558255313a93df",
+    "bytes": 49147255
   }
 }
