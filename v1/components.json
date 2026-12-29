@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 22,
+  "revision": 25,
   "components": [
     {
       "id": "proton-11.0-3_direct-ec-v8",
@@ -369,7 +369,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 8"
+      "gpu": "Adreno (TM) 8",
+      "adreno": "8xx"
     },
     {
       "id": "turnip-27.0.0-v41-patched",
@@ -382,6 +383,7 @@
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": true,
       "gpu": "Adreno (TM) 8",
+      "adreno": "8xx",
       "note": "Conseillé par son auteur pour les gros jeux."
     },
     {
@@ -395,6 +397,7 @@
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
       "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx",
       "note": "Pour les téléphones Samsung (One UI)."
     },
     {
@@ -408,6 +411,7 @@
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
       "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx",
       "note": "Un seul pilote pour les Adreno 6xx et 7xx."
     },
     {
@@ -420,7 +424,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx"
     },
     {
       "id": "turnip-27.0.0-r4-patched",
@@ -432,7 +437,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "gpu": "Adreno (TM) 7",
+      "adreno": "7xx-gen1",
       "note": "Pour les jeux Capcom récents (RE Engine) sur Adreno 7xx."
     },
     {
@@ -445,7 +451,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7|Adreno (TM) 8",
+      "adreno": "6xx 7xx 8xx"
     },
     {
       "id": "turnip-27.0.0-v39",
@@ -457,7 +464,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 8"
+      "gpu": "Adreno (TM) 8",
+      "adreno": "8xx"
     },
     {
       "id": "turnip-27.0.0-v39-patched",
@@ -470,6 +478,7 @@
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
       "gpu": "Adreno (TM) 8",
+      "adreno": "8xx",
       "note": "Conseillé par son auteur pour les gros jeux."
     },
     {
@@ -483,6 +492,7 @@
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
       "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx",
       "note": "Pour les téléphones Samsung (One UI)."
     },
     {
@@ -495,7 +505,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx"
     },
     {
       "id": "turnip-27.0.0-v38",
@@ -507,7 +518,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 8"
+      "gpu": "Adreno (TM) 8",
+      "adreno": "8xx"
     },
     {
       "id": "turnip-27.0.0-v38-patched",
@@ -520,6 +532,7 @@
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
       "gpu": "Adreno (TM) 8",
+      "adreno": "8xx",
       "note": "Conseillé par son auteur pour les gros jeux."
     },
     {
@@ -533,6 +546,7 @@
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
       "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx",
       "note": "Pour les téléphones Samsung (One UI)."
     },
     {
@@ -545,7 +559,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx"
     },
     {
       "id": "wn-turnip-1.19-p",
@@ -558,6 +573,7 @@
       "homepage": "https://github.com/WinNative-Emu/Drivers",
       "required": false,
       "gpu": "Adreno (TM) 6|Adreno (TM) 7|Adreno (TM) 8",
+      "adreno": "6xx 7xx 8xx",
       "note": "Alternative à Turnip V41, version performances."
     },
     {
@@ -571,6 +587,7 @@
       "homepage": "https://github.com/WinNative-Emu/Drivers",
       "required": false,
       "gpu": "Adreno (TM) 6|Adreno (TM) 7|Adreno (TM) 8",
+      "adreno": "6xx 7xx 8xx",
       "note": "Alternative à Turnip V41, version équilibrée."
     },
     {
@@ -583,7 +600,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 8"
+      "gpu": "Adreno (TM) 8",
+      "adreno": "8xx"
     },
     {
       "id": "turnip-26.3.0-v37-patched",
@@ -596,6 +614,7 @@
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
       "gpu": "Adreno (TM) 8",
+      "adreno": "8xx",
       "note": "Conseillé par son auteur pour les gros jeux."
     },
     {
@@ -609,6 +628,7 @@
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
       "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx",
       "note": "Pour les téléphones Samsung (One UI)."
     },
     {
@@ -621,7 +641,8 @@
       "license": "MIT",
       "homepage": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
       "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx"
     },
     {
       "id": "turnip-26.0.0-r8",
@@ -639,7 +660,8 @@
         "commit": "c10cba7efaa003e11c5c832bb2347e55c619ae7a"
       },
       "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx"
     },
     {
       "id": "turnip-26.0.0-r8-gmem",
@@ -657,7 +679,8 @@
         "commit": "c10cba7efaa003e11c5c832bb2347e55c619ae7a"
       },
       "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "gpu": "Adreno (TM) 7",
+      "adreno": "710 720",
       "note": "Conseillé par son auteur pour les Adreno 710 et 720."
     },
     {
@@ -676,7 +699,8 @@
         "commit": "c10cba7efaa003e11c5c832bb2347e55c619ae7a"
       },
       "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7"
+      "gpu": "Adreno (TM) 6|Adreno (TM) 7",
+      "adreno": "6xx 7xx"
     },
     {
       "id": "turnip-26.0.0-a8xx",
@@ -695,7 +719,38 @@
       },
       "required": false,
       "gpu": "Adreno (TM) 8",
+      "adreno": "8xx",
+      "is_trial": true,
       "note": "Très expérimental : l'affichage du téléphone peut se bloquer jusqu'à son redémarrage. À choisir toi-même dans les options d'un jeu."
+    },
+    {
+      "id": "panvk-27.0.0-fristonerr-4.0.1",
+      "kind": "gpu-driver",
+      "name": "PanVK FristOneRR 4.0.1",
+      "url": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases/download/v4.0.1/PanVK-FristOneRR-v4.0.1.zip",
+      "sha256": "d047e424f2a12662e35e74d8c6c680756b6dafe163107ab9485e303be743f4a5",
+      "bytes": 8652867,
+      "license": "MIT",
+      "homepage": "https://github.com/FristOneRR/FristOneRR-Panvk-Driver",
+      "required": false,
+      "gpu": "Mali|Immortalis",
+      "mali": "G57 G68 G77 G78",
+      "trials": "G310 G610 G615 G710 G715 G720 G725 G925",
+      "note": "Pas encore essayé avec DirectEC sur un téléphone. Le pilote du téléphone reste utilisable."
+    },
+    {
+      "id": "radv-xclipse-27.0.0-1.9.5",
+      "kind": "gpu-driver",
+      "name": "RADV Xclipse 1.9.5",
+      "url": "https://github.com/JimVulkan/radv-xclipse/releases/download/v1.9.5/radv-xclipse-27.0.0-devel-1fb017b.zip",
+      "sha256": "fb3e499f9f15ace690423a983f07cb40d7288384895f64a286ba75aed141f216",
+      "bytes": 5429615,
+      "license": "MIT",
+      "homepage": "https://github.com/JimVulkan/radv-xclipse",
+      "required": false,
+      "gpu": "Xclipse",
+      "xclipse": "920 530 940 540 550 950 960",
+      "note": "Pas encore essayé avec DirectEC sur un téléphone. Le pilote du téléphone reste utilisable."
     },
     {
       "id": "directx-june-2010",
@@ -1204,16 +1259,21 @@
       "note": "Pour les jeux OpenGL, comme les plus anciens."
     },
     {
-      "id": "wine-mono-10.4.1",
+      "id": "wine-mono-10.4.1-directec-v1",
       "kind": "mono",
       "name": "Mono 10.4.1",
-      "url": "https://dl.winehq.org/wine/wine-mono/10.4.1/wine-mono-10.4.1-x86.tar.xz",
-      "sha256": "a16606ef0724202e6a6848ece6e0cbba64d11e2f11aefe744af1d93c6d9f99bb",
-      "bytes": 39590692,
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC-API/releases/download/components/wine-mono-10.4.1-DirectEC-v1.zip",
+      "sha256": "95e72d419c2ff4ef93506e1d4ccec031fb38fc0ba29f4d76414ac5750e99c384",
+      "bytes": 86540144,
       "license": "MIT, LGPL-2.1, MS-PL, Zlib",
       "homepage": "https://github.com/wine-mono/wine-mono",
       "required": true,
-      "note": "Pour les programmes et les jeux .NET ou XNA, et pour Epic Games."
+      "note": "Pour les programmes et les jeux .NET ou XNA, et pour Epic Games.",
+      "source": {
+        "name": "wine-mono-10.4.1-DirectEC-v1",
+        "repository": "https://github.com/wine-mono/wine-mono",
+        "commit": "9265ad1416e250ba394fbc2903275a30e725b29e"
+      }
     },
     {
       "id": "fsr-4.1.2-amd",
