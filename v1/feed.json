@@ -69,7 +69,7 @@
   ],
   "catalog": {
     "schema": 1,
-    "revision": 25,
+    "revision": 26,
     "components": [
       {
         "id": "proton-11.0-3_direct-ec-v8",
@@ -630,34 +630,6 @@
         "required": false,
         "gpu": "Adreno (TM) 6|Adreno (TM) 7",
         "adreno": "6xx 7xx"
-      },
-      {
-        "id": "wn-turnip-1.19-p",
-        "kind": "gpu-driver",
-        "name": "WN-Turnip 1.19 p",
-        "url": "https://github.com/WinNative-Emu/Drivers/releases/download/v1.19/WN-Turnip-1.19-p_Axxx.zip",
-        "sha256": "661f66161fc8a029b2668e261c6fa9d5b86754e413cb314300afe8137908ea18",
-        "bytes": 2667492,
-        "license": "MIT AND GPL-3.0",
-        "homepage": "https://github.com/WinNative-Emu/Drivers",
-        "required": false,
-        "gpu": "Adreno (TM) 6|Adreno (TM) 7|Adreno (TM) 8",
-        "adreno": "6xx 7xx 8xx",
-        "note": "Alternative à Turnip V41, version performances."
-      },
-      {
-        "id": "wn-turnip-1.19-b",
-        "kind": "gpu-driver",
-        "name": "WN-Turnip 1.19 b",
-        "url": "https://github.com/WinNative-Emu/Drivers/releases/download/v1.19/WN-Turnip-1.19-b_Axxx.zip",
-        "sha256": "1a4fbae36c0062826b93179e99be00b3679b945dcd7fc7b062ba1db54e3cf55c",
-        "bytes": 2666244,
-        "license": "MIT AND GPL-3.0",
-        "homepage": "https://github.com/WinNative-Emu/Drivers",
-        "required": false,
-        "gpu": "Adreno (TM) 6|Adreno (TM) 7|Adreno (TM) 8",
-        "adreno": "6xx 7xx 8xx",
-        "note": "Alternative à Turnip V41, version équilibrée."
       },
       {
         "id": "turnip-26.3.0-v37",
@@ -1366,22 +1338,22 @@
   },
   "updates": {
     "com.direct.EC": {
-      "version": "3.1.8",
-      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.8/DirectEC-3.1.8-Original.apk",
-      "sha256": "46679c5d264b8cfe487d3694852ae6a584c8044844f94c6ee605e41de5917e43",
-      "bytes": 54837684
+      "version": "3.1.9",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.9/DirectEC-3.1.9-Original.apk",
+      "sha256": "5dea5984deb6db4a7e58ef73468f2f06b0dd1454467e0109c4cd5ad926bb3024",
+      "bytes": 62894840
     },
     "com.miHoYo.Yuanshen": {
-      "version": "3.1.8",
-      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.8/DirectEC-3.1.8-REDMAGIC.apk",
-      "sha256": "37773c616863f5a8ff80520373065c1030b2caf22b3b9751e45d360095c599a6",
-      "bytes": 54837684
+      "version": "3.1.9",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.9/DirectEC-3.1.9-REDMAGIC.apk",
+      "sha256": "929f869639cd305e26ae2638050e4c1893fef4dbb759eb01ba58ae547f5de84c",
+      "bytes": 62894840
     },
     "com.antutu.ABenchMark": {
-      "version": "3.1.8",
-      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.8/DirectEC-3.1.8-AnTuTu.apk",
-      "sha256": "c4155ea39f4bbf37a6d305578eaa9520ec99f66ca5b3cdc4640c2776356f980b",
-      "bytes": 54837684
+      "version": "3.1.9",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.1.9/DirectEC-3.1.9-AnTuTu.apk",
+      "sha256": "051e4e9b2676939085d40ad691078e0e4f1b41348d36b8039e47e0c89a130e47",
+      "bytes": 62894840
     }
   }
 }

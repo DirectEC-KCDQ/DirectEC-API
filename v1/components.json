@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 25,
+  "revision": 26,
   "components": [
     {
       "id": "proton-11.0-3_direct-ec-v8",
@@ -561,34 +561,6 @@
       "required": false,
       "gpu": "Adreno (TM) 6|Adreno (TM) 7",
       "adreno": "6xx 7xx"
-    },
-    {
-      "id": "wn-turnip-1.19-p",
-      "kind": "gpu-driver",
-      "name": "WN-Turnip 1.19 p",
-      "url": "https://github.com/WinNative-Emu/Drivers/releases/download/v1.19/WN-Turnip-1.19-p_Axxx.zip",
-      "sha256": "661f66161fc8a029b2668e261c6fa9d5b86754e413cb314300afe8137908ea18",
-      "bytes": 2667492,
-      "license": "MIT AND GPL-3.0",
-      "homepage": "https://github.com/WinNative-Emu/Drivers",
-      "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7|Adreno (TM) 8",
-      "adreno": "6xx 7xx 8xx",
-      "note": "Alternative à Turnip V41, version performances."
-    },
-    {
-      "id": "wn-turnip-1.19-b",
-      "kind": "gpu-driver",
-      "name": "WN-Turnip 1.19 b",
-      "url": "https://github.com/WinNative-Emu/Drivers/releases/download/v1.19/WN-Turnip-1.19-b_Axxx.zip",
-      "sha256": "1a4fbae36c0062826b93179e99be00b3679b945dcd7fc7b062ba1db54e3cf55c",
-      "bytes": 2666244,
-      "license": "MIT AND GPL-3.0",
-      "homepage": "https://github.com/WinNative-Emu/Drivers",
-      "required": false,
-      "gpu": "Adreno (TM) 6|Adreno (TM) 7|Adreno (TM) 8",
-      "adreno": "6xx 7xx 8xx",
-      "note": "Alternative à Turnip V41, version équilibrée."
     },
     {
       "id": "turnip-26.3.0-v37",
