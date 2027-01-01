@@ -1338,22 +1338,22 @@
   },
   "updates": {
     "com.direct.EC": {
-      "version": "3.2.1",
-      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.2.1/DirectEC-3.2.1-Original.apk",
-      "sha256": "06c3d66e8885edd4cfe29f8c54c645e7010131e6139c27cf7fd25ee55d14925e",
-      "bytes": 63292351
+      "version": "3.2.2",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.2.2/DirectEC-3.2.2-Original.apk",
+      "sha256": "e506c7097d1eff7959cbed5849e098ce60994e9278527b37ec1ac84e674e8632",
+      "bytes": 63337616
     },
     "com.miHoYo.Yuanshen": {
-      "version": "3.2.1",
-      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.2.1/DirectEC-3.2.1-REDMAGIC.apk",
-      "sha256": "b2d7a8c849367aedebb7f01256c3a563123776f219d39132756211c3fb14b113",
-      "bytes": 63292351
+      "version": "3.2.2",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.2.2/DirectEC-3.2.2-REDMAGIC.apk",
+      "sha256": "ed341813c0bb87db8e908a761dafd3d9295fa2620a9ad0c50cbdaeea4fd8c143",
+      "bytes": 63337616
     },
     "com.antutu.ABenchMark": {
-      "version": "3.2.1",
-      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.2.1/DirectEC-3.2.1-AnTuTu.apk",
-      "sha256": "7aa35bf1d17a799068b5ba361a038794d35d48ea159326dabe07cdcbd4b9fa1a",
-      "bytes": 63292351
+      "version": "3.2.2",
+      "url": "https://github.com/DirectEC-KCDQ/DirectEC/releases/download/v3.2.2/DirectEC-3.2.2-AnTuTu.apk",
+      "sha256": "986ece6f500fe7133ade45cd179353fa99f859b125ed06ee30cdb0c882a15055",
+      "bytes": 63337616
     }
   }
 }
